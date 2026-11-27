@@ -155,9 +155,12 @@ const fromProject = (p: Project): Row => ({
   links: p.links,
   image: p.image,
   more: (
-    <More title="The hard part">
-      <p className="lesser">{p.challenge}</p>
-    </More>
+    <>
+      <p className="lesser">{p.part}</p>
+      <More title="The hard part">
+        <p className="lesser">{p.challenge}</p>
+      </More>
+    </>
   ),
 });
 
@@ -250,7 +253,6 @@ function ProjectRow({ r }: { r: Row }) {
           <span className="glint text-xs">{r.meta}</span>
         </h3>
         <p className="mt-2 text-sm leading-relaxed text-fg">{r.line}</p>
-        <p className="lesser mt-1.5 text-sm leading-relaxed">{r.part}</p>
         <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
           <Tags items={r.tags.slice(0, 5)} className="" />
           <ExtLinks links={r.links} note={r.note} />
@@ -341,8 +343,8 @@ function Timeline({ stops }: { stops: Stop[] }) {
           <p className="glint text-xs font-semibold uppercase tracking-[0.12em]">{s.dates}</p>
           <h3 className="mt-1.5 font-medium leading-snug text-bright">{s.title}</h3>
           <p className="text-xs text-subtle">{s.sub}</p>
-          <p className="lesser mt-2 text-sm leading-relaxed">{s.body}</p>
-          {s.tags && <Tags items={s.tags} />}
+          {s.body && <p className="lesser mt-2 text-sm leading-relaxed">{s.body}</p>}
+          {s.tags && s.tags.length > 0 && <Tags items={s.tags} />}
         </Reveal>
       ))}
     </ol>
@@ -429,8 +431,7 @@ export function Contact() {
           Let&rsquo;s build <em className="text-accent">something</em>.
         </p>
         <p className="lesser mt-4 max-w-md leading-relaxed">
-          Hiring a software engineering intern or co-op? I can start right away, and I&rsquo;m applying for Summer 2027
-          too. Email is the fastest way to reach me.
+          Email is the fastest way to reach me.
         </p>
         <a href={mailto} className="mt-6 inline-block break-all text-lg font-medium text-bright link-underline">
           {siteConfig.email}
