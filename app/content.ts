@@ -263,4 +263,4 @@ export const about = [
 ];
 
 export const offClock =
-  "The tattoos I wear: koi, a Hannya mask, foo dogs and a Solo Leveling piece.";
+  "The tattoos I wear: koi, a Hannya mask, foo dogs and a Solo Leveling piece. Curious about one, or want to swap ideas for the next? Message me.";
