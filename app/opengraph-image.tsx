@@ -34,7 +34,7 @@ export default async function OpengraphImage() {
 			>
 				<div style={{ display: 'flex', alignItems: 'center', fontSize: 24, color: '#ffffff' }}>
 					<span style={{ width: 12, height: 12, borderRadius: 6, background: AMETHYST, marginRight: 14 }} />
-					Open to software engineering internships and co-ops
+					AI Automation Engineer @ BorisMTax
 				</div>
 				<div style={{ display: 'flex', flexDirection: 'column' }}>
 					<div style={{ display: 'flex', fontFamily: 'Instrument Serif', fontSize: 132, color: '#ffffff', letterSpacing: -2, lineHeight: 1 }}>

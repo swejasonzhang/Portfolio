@@ -2,10 +2,10 @@ export const siteConfig = {
   name: "Jason Zhang",
   givenName: "Jason",
   familyName: "Zhang",
-  jobTitle: "Software Engineer",
-  title: "Jason Zhang | Software Engineer & Founder of Inkmity",
+  jobTitle: "AI Automation Engineer",
+  title: "Jason Zhang | AI Automation Engineer @ BorisMTax",
   description:
-    "Jason Zhang is a software engineer in New York and founder of Inkmity, a live booking app. CS student at Queens College (CUNY), open to internships and co-ops.",
+    "Jason Zhang is an AI automation engineer at BorisMTax in New York and founder of Inkmity, a live booking app. CS student at Queens College (CUNY).",
   url: "https://swejasonzhang.netlify.app",
   email: "swejasonzhang@gmail.com",
   resume: "/assets/swejasonzhang.pdf",

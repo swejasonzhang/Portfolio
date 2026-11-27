@@ -181,14 +181,22 @@ export type Job = { org: string; title: string; type: string; dates: string; sum
 
 export const experience: Job[] = [
   {
+    org: "BorisMTax",
+    title: "AI Automation Engineer",
+    type: "Full-time",
+    dates: "Nov 2026 — Present",
+    current: true,
+    summary: "First AI automation engineer at the firm.",
+    tags: [],
+  },
+  {
     org: "Inkmity",
     title: "Founder & Software Developer",
     type: "New York, NY",
     dates: "Aug 2025 — Present",
     current: true,
     href: "https://inkmity.com/",
-    summary:
-      "Launched a booking app, live since July 2026, that lets independent New York tattoo artists take a booking, waiver and card deposit from one link in their Instagram bio. Built the first version myself, including a deposit that counts as paid only when Stripe's signed webhook confirms it. Since June 2026 I direct Claude Code and hand-test every release, which caught sign-in, onboarding and translation bugs; I run it in production on Vercel and Render.",
+    summary: "Built and launched a booking app for NYC tattoo artists, live since July 2026; pitched 10+ shops in person.",
     tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Stripe"],
   },
   {
@@ -196,8 +204,7 @@ export const experience: Job[] = [
     title: "Software Engineer",
     type: "Contract · Remote",
     dates: "Feb — Jul 2025",
-    summary:
-      "Cut a 10+ person marketing team's daily update of 100+ artists' data from several hours by hand to minutes: sole author of 19 Python scripts, run daily, pulling TikTok, Instagram, YouTube and X metrics from the Ensemble Data and Chartmetric APIs into Google Sheets, with Slack alerts. Also wrote a Slack-to-Google Drive filing script and built a MERN dashboard and a creator-voting site with Stripe Checkout.",
+    summary: "Cut a 10+ person team's daily update of 100+ artists' data from hours to minutes with 19 Python scripts.",
     tags: ["Python", "Google Sheets API", "Slack API", "Stripe", "MERN"],
   },
   {
@@ -205,8 +212,7 @@ export const experience: Job[] = [
     title: "Software Engineer Intern",
     type: "Remote",
     dates: "Nov 2024 — Feb 2025",
-    summary:
-      "Built Node.js and Firebase endpoints and Twilio SMS integrations so Vera, the company's bot, could hold a personal text conversation with each user and connect them to people with shared interests. Worked through code review with the CTO on a three-person engineering team.",
+    summary: "Built Node.js, Firebase and Twilio SMS endpoints so the company's bot could text each user one-on-one.",
     tags: ["Node.js", "Firebase", "Twilio"],
   },
   {
@@ -214,8 +220,7 @@ export const experience: Job[] = [
     title: "Software Engineering Fellow",
     type: "Remote",
     dates: "Jul — Oct 2024",
-    summary:
-      "Built the professor search page and API route for ProfScore, a three-person Rate My Professor app. Added Calmify's first Stripe Checkout route, Clerk setup and OpenAI flashcard prompt, then built its flashcard UI.",
+    summary: "Built ProfScore's professor search and Calmify's Stripe, Clerk and OpenAI setup.",
     tags: ["Next.js", "React", "Stripe", "Clerk"],
   },
 ];
@@ -227,20 +232,20 @@ export const education: School[] = [
     school: "Queens College (CUNY)",
     degree: "B.S. in Computer Science",
     dates: "Fall 2026 — June 2028 (expected)",
-    summary: "Evening classes, with C++ this term, so I can start an internship or co-op now.",
+    summary: "",
     current: true,
   },
   {
     school: "App Academy",
     degree: "Full-Stack Software Engineering Certificate",
     dates: "Aug — Dec 2023",
-    summary: "JavaScript, React, Redux, Ruby on Rails, PostgreSQL, MongoDB, Express and Node.js. Built Amazeon alone and Bonjour World with a team of four.",
+    summary: "",
   },
   {
     school: "College of Staten Island (CUNY)",
     degree: "Computer Science coursework",
     dates: "2020 — 2022",
-    summary: "Where I started computer science, including data structures and algorithms, before transferring to Queens College.",
+    summary: "",
   },
 ];
 
@@ -254,10 +259,8 @@ export const skills: { group: string; items: string[] }[] = [
 ];
 
 export const about = [
-  "I'm a software engineer and computer science student in New York who likes making the thing and then taking it to the people it's for. I built the first version of Inkmity myself, then pitched it to more than ten tattoo shops in person and sat down with a studio to hear how booking actually breaks for them.",
-  "Before that I interned at Series, building the endpoints and Twilio SMS integration behind Vera, the company's texting bot, and at Move Tact I cut a marketing team's daily data update from several hours to minutes with Python. I'm finishing a B.S. at Queens College (CUNY) with evening classes, so I can start an internship or co-op now.",
-  "Since June 2026 I build with Claude Code, and I'm open about which work I wrote by hand and which I directed.",
+  "I like making the thing, then taking it to the people it's for. By day, AI automation at BorisMTax. Otherwise it's Inkmity and whatever I'm building next with Claude Code, and I'm upfront about what I wrote by hand and what I directed.",
 ];
 
 export const offClock =
-  "Off the clock: anime, games and tattoo art. I wear koi, a Hannya mask, foo dogs and a Solo Leveling piece; getting stronger one honest level at a time is how I think about engineering, too.";
+  "The tattoos I wear: koi, a Hannya mask, foo dogs and a Solo Leveling piece.";
